@@ -1,3 +1,5 @@
+> **Moved:** development continues in [LuauCompila](https://github.com/vantoanvh/LuauCompila). This repository is no longer maintained.
+
 # **LuauVM**
 
 An insanely **fast** luau bytecode interpreter in luau.<br>
